@@ -26,6 +26,12 @@ Or:
 npm install @passwordlessdev/passwordless-client
 ```
 
+Or:
+
+```console
+pnpm add @passwordlessdev/passwordless-client
+```
+
 Next, your front end must import the library to call the methods:
 
 ```js
@@ -78,10 +84,13 @@ For advanced usages, you can also configure the `origin` and the `rpid`.
 
 ## Build the library
 
-Run:
+This repository uses [pnpm](https://pnpm.io), pinned through the `packageManager` field in
+`package.json`. Enable it with Corepack, then install dependencies and build:
 
 ```console
-yarn build
+corepack enable
+pnpm install
+pnpm build
 ```
 
 ## Obtaining your API credentials

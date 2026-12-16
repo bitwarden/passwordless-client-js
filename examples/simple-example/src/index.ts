@@ -95,7 +95,7 @@ app.use(express.static('public'));
 
 // Serve the local client-js build at /passwordless-client-js so the demo
 // exercises this repo's source instead of the published CDN bundle. Resolved
-// from the cwd (the example root); run `npm run build` at the repo root first.
+// from the cwd (the example root); run `pnpm run build` at the repo root first.
 app.use('/passwordless-client-js', express.static('../../dist'));
 
 const shutdown = () => {

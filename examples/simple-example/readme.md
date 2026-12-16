@@ -15,8 +15,8 @@ Please read the documentation here: https://docs.passwordless.dev
    has something to serve:
    ```
    cd ../..
-   npm install
-   npm run build
+   pnpm install
+   pnpm run build
    cd examples/simple-example
    ```
 3. Create a `.env` file in this directory and add the following variables:
@@ -33,8 +33,8 @@ Please read the documentation here: https://docs.passwordless.dev
      Passwordless instance if self-hosting.
 5. Install dependencies and start the app:
    ```
-   npm install
-   npm run dev
+   pnpm install
+   pnpm run dev
    ```
 
 Open <http://localhost:5024/> in a browser, register a passkey, then sign in
@@ -45,5 +45,5 @@ with the alias you used.
 Because this example serves `../../dist`, the typical edit loop is:
 
 1. Edit `src/passwordless.ts` (or `src/types.ts`) at the repo root.
-2. Run `npm run build` at the repo root to regenerate the bundles.
+2. Run `pnpm run build` at the repo root to regenerate the bundles.
 3. Refresh the browser tab — no example restart needed.
